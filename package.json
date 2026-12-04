@@ -1,5 +1,5 @@
 {
-  "name": "signout-guard",
+  "name": "youtube-signout-guard",
   "version": "1.0.0",
   "private": true,
   "description": "Chrome extension that asks before you sign out of YouTube and YouTube Studio.",

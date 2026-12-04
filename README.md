@@ -22,7 +22,7 @@ Everything else in the menu (Switch account, Google Account, Settings, …) work
 
 ## Install (Load unpacked)
 
-1. Download this repo (Code → Download ZIP, then unzip) or `git clone` it.
+1. Download this repo (Code → Download ZIP, then unzip) or clone it: `git clone https://github.com/NaviRamyle/youtube-signout-guard`.
 2. Open `chrome://extensions`.
 3. Turn on **Developer mode** (top right).
 4. Click **Load unpacked** and pick the **`extension`** folder.
