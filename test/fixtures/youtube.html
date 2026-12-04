@@ -1,0 +1,113 @@
+<!doctype html>
+<!-- Test fixture: copies the markup of YouTube's account menu (ytd-multi-page-menu-renderer).
+     Served by test/run.mjs as https://www.youtube.com/ to a throwaway headless Chrome. -->
+<html lang="en" dark>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test fixture: YouTube account menu</title>
+<link rel="stylesheet" href="/fixture.css">
+</head>
+<body>
+<ytd-app>
+  <div id="masthead">
+    <div class="logo"><i></i>Fixture</div>
+    <div class="search"></div>
+    <button id="avatar-btn" aria-label="Account menu">T</button>
+  </div>
+  <main>
+    <div class="card"></div>
+    <div class="card"></div>
+    <div class="card"></div>
+    <div class="card"></div>
+    <div class="card"></div>
+    <div class="card"></div>
+    <div class="card"></div>
+    <div class="card"></div>
+  </main>
+  <section id="extras" aria-label="Test-only controls (not part of YouTube)">
+  <div role="menu" class="extra"><div role="menuitem" tabindex="0" id="fallback-item">Sign out</div></div>
+  <a class="extra" id="plain-logout" href="/logout">Plain /logout link (no page handler)</a>
+  <a class="extra" id="other-logout" href="https://example.com/logout">example.com/logout</a>
+  <a class="extra" id="video-title" href="/watch?v=fixture"><span>Sign out</span></a>
+  <div class="extra" id="textbox" contenteditable="true">Sign out</div>
+</section>
+  <ytd-popup-container class="popup">
+    <tp-yt-iron-dropdown opened>
+      <ytd-multi-page-menu-renderer>
+        <div id="header"><div class="pic"></div><div><b>Test User</b><span>@testuser</span><a href="/channel/fixture">View your channel</a></div></div>
+        <div id="sections">
+      <yt-multi-page-menu-section-renderer>
+        <div id="items">
+        <ytd-compact-link-renderer class="style-scope yt-multi-page-menu-section-renderer" data-name="account">
+          <a id="endpoint" class="yt-simple-endpoint style-scope ytd-compact-link-renderer" tabindex="-1" href="https://myaccount.google.com/">
+            <tp-yt-paper-item class="style-scope ytd-compact-link-renderer" role="link" tabindex="0" aria-disabled="false">
+              <div id="content-icon" class="content-icon style-scope ytd-compact-link-renderer"><yt-icon><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-7 8c0-3.3 3.1-6 7-6s7 2.7 7 6H5z"/></svg></yt-icon></div>
+              <div id="primary-text-container" class="style-scope ytd-compact-link-renderer"><yt-formatted-string id="label" class="style-scope ytd-compact-link-renderer">Google Account</yt-formatted-string></div>
+            </tp-yt-paper-item>
+          </a>
+        </ytd-compact-link-renderer>
+        <ytd-compact-link-renderer class="style-scope yt-multi-page-menu-section-renderer" data-name="switch">
+          <a id="endpoint" class="yt-simple-endpoint style-scope ytd-compact-link-renderer" tabindex="-1">
+            <tp-yt-paper-item class="style-scope ytd-compact-link-renderer" role="link" tabindex="0" aria-disabled="false">
+              <div id="content-icon" class="content-icon style-scope ytd-compact-link-renderer"><yt-icon><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h12l-3-3 1.4-1.4L20 8l-5.6 5.4L13 12l3-3H4V7zm16 10H8l3 3-1.4 1.4L4 16l5.6-5.4L11 12l-3 3h12v2z"/></svg></yt-icon></div>
+              <div id="primary-text-container" class="style-scope ytd-compact-link-renderer"><yt-formatted-string id="label" class="style-scope ytd-compact-link-renderer">Switch account</yt-formatted-string></div>
+              <span id="right-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.4 18.4L8 17l5-5-5-5 1.4-1.4L15.8 12l-6.4 6.4z"/></svg></span>
+            </tp-yt-paper-item>
+          </a>
+        </ytd-compact-link-renderer>
+        <ytd-compact-link-renderer class="style-scope yt-multi-page-menu-section-renderer" data-name="family">
+          <a id="endpoint" class="yt-simple-endpoint style-scope ytd-compact-link-renderer" tabindex="-1" href="/familycenter">
+            <tp-yt-paper-item class="style-scope ytd-compact-link-renderer" role="link" tabindex="0" aria-disabled="false">
+              <div id="content-icon" class="content-icon style-scope ytd-compact-link-renderer"><yt-icon><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21l-1.5-1.3C5.4 15.1 2 12.1 2 8.5 2 5.4 4.4 3 7.5 3c1.7 0 3.4.8 4.5 2.1C13.1 3.8 14.8 3 16.5 3 19.6 3 22 5.4 22 8.5c0 3.6-3.4 6.6-8.5 11.2L12 21z"/></svg></yt-icon></div>
+              <div id="primary-text-container" class="style-scope ytd-compact-link-renderer"><yt-formatted-string id="label" class="style-scope ytd-compact-link-renderer">Family Center</yt-formatted-string></div>
+            </tp-yt-paper-item>
+          </a>
+        </ytd-compact-link-renderer>
+        <ytd-compact-link-renderer class="style-scope yt-multi-page-menu-section-renderer" data-name="signout">
+          <a id="endpoint" class="yt-simple-endpoint style-scope ytd-compact-link-renderer" tabindex="-1" href="/logout">
+            <tp-yt-paper-item class="style-scope ytd-compact-link-renderer" role="link" tabindex="0" aria-disabled="false">
+              <div id="content-icon" class="content-icon style-scope ytd-compact-link-renderer"><yt-icon><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5v-2H5V5h5V3zm6.6 4.4l-1.4 1.4 2.2 2.2H9v2h8.4l-2.2 2.2 1.4 1.4 4.6-4.6-4.6-4.6z"/></svg></yt-icon></div>
+              <div id="primary-text-container" class="style-scope ytd-compact-link-renderer"><yt-formatted-string id="label" class="style-scope ytd-compact-link-renderer">Sign out</yt-formatted-string></div>
+            </tp-yt-paper-item>
+          </a>
+        </ytd-compact-link-renderer>
+        </div>
+      </yt-multi-page-menu-section-renderer>
+      <yt-multi-page-menu-section-renderer>
+        <div id="items">
+        <ytd-compact-link-renderer class="style-scope yt-multi-page-menu-section-renderer" data-name="studio">
+          <a id="endpoint" class="yt-simple-endpoint style-scope ytd-compact-link-renderer" tabindex="-1" href="https://studio.youtube.com/">
+            <tp-yt-paper-item class="style-scope ytd-compact-link-renderer" role="link" tabindex="0" aria-disabled="false">
+              <div id="content-icon" class="content-icon style-scope ytd-compact-link-renderer"><yt-icon><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5zm6 3v8l6-4-6-4z"/></svg></yt-icon></div>
+              <div id="primary-text-container" class="style-scope ytd-compact-link-renderer"><yt-formatted-string id="label" class="style-scope ytd-compact-link-renderer">YouTube Studio</yt-formatted-string></div>
+            </tp-yt-paper-item>
+          </a>
+        </ytd-compact-link-renderer>
+        <ytd-compact-link-renderer class="style-scope yt-multi-page-menu-section-renderer" data-name="appearance">
+          <a id="endpoint" class="yt-simple-endpoint style-scope ytd-compact-link-renderer" tabindex="-1">
+            <tp-yt-paper-item class="style-scope ytd-compact-link-renderer" role="link" tabindex="0" aria-disabled="false">
+              <div id="content-icon" class="content-icon style-scope ytd-compact-link-renderer"><yt-icon><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.5 0-1-.1-1.4A5.5 5.5 0 0 1 13.4 3.1 9 9 0 0 0 12 3z"/></svg></yt-icon></div>
+              <div id="primary-text-container" class="style-scope ytd-compact-link-renderer"><yt-formatted-string id="label" class="style-scope ytd-compact-link-renderer">Appearance: Device theme</yt-formatted-string></div>
+              <span id="right-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.4 18.4L8 17l5-5-5-5 1.4-1.4L15.8 12l-6.4 6.4z"/></svg></span>
+            </tp-yt-paper-item>
+          </a>
+        </ytd-compact-link-renderer>
+        <ytd-compact-link-renderer class="style-scope yt-multi-page-menu-section-renderer" data-name="settings">
+          <a id="endpoint" class="yt-simple-endpoint style-scope ytd-compact-link-renderer" tabindex="-1" href="/account">
+            <tp-yt-paper-item class="style-scope ytd-compact-link-renderer" role="link" tabindex="0" aria-disabled="false">
+              <div id="content-icon" class="content-icon style-scope ytd-compact-link-renderer"><yt-icon><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM10.5 2h3l.5 2.6 1.9.8 2.2-1.5 2.1 2.1-1.5 2.2.8 1.9 2.5.4v3l-2.5.5-.8 1.9 1.5 2.2-2.1 2.1-2.2-1.5-1.9.8-.5 2.5h-3l-.5-2.5-1.9-.8-2.2 1.5-2.1-2.1 1.5-2.2-.8-1.9L2 13.5v-3l2.5-.5.8-1.9-1.5-2.2 2.1-2.1 2.2 1.5 1.9-.8.5-2.5z"/></svg></yt-icon></div>
+              <div id="primary-text-container" class="style-scope ytd-compact-link-renderer"><yt-formatted-string id="label" class="style-scope ytd-compact-link-renderer">Settings</yt-formatted-string></div>
+            </tp-yt-paper-item>
+          </a>
+        </ytd-compact-link-renderer>
+        </div>
+      </yt-multi-page-menu-section-renderer>
+        </div>
+      </ytd-multi-page-menu-renderer>
+    </tp-yt-iron-dropdown>
+  </ytd-popup-container>
+</ytd-app>
+<script src="/fixture.js"></script>
+</body>
+</html>

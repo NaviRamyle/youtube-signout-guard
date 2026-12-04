@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Sign-out Guard icon: a shield holding back an exit arrow. -->
+  <path d="M64 8 L112 24 V60 C112 91 92 111 64 121 C36 111 16 91 16 60 V24 Z"
+        fill="#E53935" stroke="#C62828" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M54 40 H42 V86 H54"/>
+    <path d="M56 63 H88"/>
+    <path d="M76 51 L88 63 L76 75"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+  <!-- Sign-out Guard icon, simplified for 16 px. -->
+  <path d="M8 0.8 L14.6 2.9 V7.6 C14.6 11.6 11.9 14.2 8 15.3 C4.1 14.2 1.4 11.6 1.4 7.6 V2.9 Z" fill="#E53935"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6.6 5 H5 V10.6 H6.6"/>
+    <path d="M7.4 7.8 H11.2"/>
+    <path d="M9.6 6.2 L11.2 7.8 L9.6 9.4"/>
+  </g>
+</svg>

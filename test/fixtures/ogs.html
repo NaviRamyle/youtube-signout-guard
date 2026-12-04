@@ -1,0 +1,34 @@
+<!doctype html>
+<!-- Test fixture: a stand-in for Google's account switcher (the ogs.google.com iframe on Google
+     sites). Its real markup is not public; this only copies the parts the guard relies on:
+     a "Sign out of all accounts" link to accounts.google.com/Logout. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test fixture: Google account switcher</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; font: 14px/20px Arial, Helvetica, sans-serif; background: #e9eef6; color: #1f1f1f; }
+  .card { margin: 8px; padding: 16px; background: #f8fafd; border-radius: 24px; text-align: center; }
+  .pic { width: 64px; height: 64px; border-radius: 50%; background: #7b5cd6; margin: 8px auto; }
+  a { color: inherit; text-decoration: none; display: block; padding: 12px 16px; border-radius: 24px; }
+  a:hover, a:focus { background: rgba(0,0,0,.06); outline: none; }
+  .manage { border: 1px solid #747775; display: inline-block; margin: 8px 0 16px; padding: 8px 20px; color: #0b57d0; }
+  .list { text-align: left; background: #fff; border-radius: 16px; overflow: hidden; }
+</style>
+</head>
+<body>
+  <div class="card" role="dialog" aria-label="Google Account">
+    <div>test.user@example.com</div>
+    <div class="pic"></div>
+    <div style="font-size:22px;line-height:28px">Hi, Test!</div>
+    <a class="manage" data-name="manage" href="https://myaccount.google.com/">Manage your Google Account</a>
+    <div class="list">
+      <a data-name="add" href="https://accounts.google.com/AddSession?continue=https://www.google.com/">Add another account</a>
+      <a data-name="signout" href="https://accounts.google.com/Logout?hl=en&amp;continue=https://www.google.com/">Sign out of all accounts</a>
+    </div>
+  </div>
+<script src="/fixture.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!doctype html>
+<!-- Test fixture: a Google page that embeds the account switcher iframe, like Gmail or Search do.
+     Served as https://www.google.com/; the guard does not run here, only inside the iframe. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Test fixture: Google page with account switcher</title>
+<style>
+  body { margin: 0; font: 14px Arial, sans-serif; background: #fff; }
+  header { height: 56px; display: flex; align-items: center; padding: 0 16px; border-bottom: 1px solid #ddd; }
+  iframe { position: fixed; top: 64px; right: 16px; width: 380px; height: 460px; border: 0; border-radius: 28px; box-shadow: 0 4px 16px rgba(0,0,0,.2); }
+</style>
+</head>
+<body>
+  <header>Google page fixture
+    <!-- Test only: the guard must not run on this page, only inside the ogs.google.com iframe. -->
+    <a id="top-signout" data-name="top-signout" href="https://accounts.google.com/Logout" style="margin-left:16px">Sign out</a>
+  </header>
+  <iframe id="ogs" src="https://ogs.google.com/u/0/widget/account?fixture=1" title="Account switcher"></iframe>
+<script src="/fixture.js"></script>
+</body>
+</html>

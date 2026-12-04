@@ -1,0 +1,37 @@
+/* Shared look for the test fixtures. Not YouTube's CSS: just close enough to judge the dialog. */
+html { --bg: #0f0f0f; --menu: #282828; --text: #f1f1f1; --text2: #aaa; --hover: rgba(255,255,255,.1);
+  --line: rgba(255,255,255,.2); --card: #272727; --avatar: #7b5cd6; background: var(--bg); }
+html:not([dark]) { --bg: #fff; --menu: #fff; --text: #0f0f0f; --text2: #606060; --hover: rgba(0,0,0,.05);
+  --line: rgba(0,0,0,.1); --card: #e5e5e5; }
+body { margin: 0; font-family: Roboto, Arial, Helvetica, sans-serif; color: var(--text); }
+#masthead { height: 56px; display: flex; align-items: center; padding: 0 16px; gap: 16px; }
+.logo { display: flex; align-items: center; gap: 6px; font: 700 18px/1 Arial, sans-serif; letter-spacing: -.5px; white-space: nowrap; }
+.logo i { width: 28px; height: 20px; background: #8a8a8a; border-radius: 6px; display: inline-block; }
+.search { flex: 1; max-width: 520px; margin: 0 auto; height: 38px; border: 1px solid var(--line); border-radius: 20px; }
+#avatar-btn { width: 32px; height: 32px; border-radius: 50%; border: 0; padding: 0; background: var(--avatar); color: #fff; font: 500 14px Arial, sans-serif; cursor: pointer; }
+main { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px 16px; padding: 16px 24px; }
+.card { aspect-ratio: 16 / 9; background: var(--card); border-radius: 12px; }
+.popup { position: fixed; top: 52px; right: 16px; z-index: 2202; }
+tp-yt-iron-dropdown { display: none; }
+tp-yt-iron-dropdown[opened] { display: block; }
+ytd-multi-page-menu-renderer { display: block; width: 300px; max-height: calc(100vh - 72px); overflow: auto; background: var(--menu);
+  border-radius: 12px; box-shadow: 0 4px 32px rgba(0, 0, 0, .25); }
+#header { display: flex; gap: 16px; padding: 16px; border-bottom: 1px solid var(--line); }
+#header .pic { width: 40px; height: 40px; border-radius: 50%; background: var(--avatar); flex: none; }
+#header b { display: block; font-size: 16px; font-weight: 500; }
+#header span { display: block; font-size: 14px; color: var(--text); margin-top: 2px; }
+#header a { display: block; color: #3ea6ff; font-size: 14px; margin-top: 8px; text-decoration: none; }
+html:not([dark]) #header a { color: #065fd4; }
+yt-multi-page-menu-section-renderer { display: block; padding: 8px 0; border-bottom: 1px solid var(--line); }
+yt-multi-page-menu-section-renderer:last-child { border-bottom: 0; }
+ytd-compact-link-renderer { display: block; }
+a#endpoint { color: inherit; text-decoration: none; display: block; }
+tp-yt-paper-item { display: flex; align-items: center; min-height: 40px; padding: 0 16px; gap: 16px; cursor: pointer; outline: none; }
+tp-yt-paper-item:hover, tp-yt-paper-item:focus { background: var(--hover); }
+#content-icon svg, #right-icon svg { width: 24px; height: 24px; fill: currentColor; display: block; }
+#primary-text-container { flex: 1; }
+yt-formatted-string { font-size: 14px; line-height: 20px; }
+#extras { padding: 8px 24px 24px; display: flex; gap: 12px; flex-wrap: wrap; font-size: 13px; }
+#extras .extra { border: 1px dashed var(--line); border-radius: 8px; padding: 6px 10px; color: var(--text2); }
+#extras a { text-decoration: none; }
+.shot #extras { display: none; }
